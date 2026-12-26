@@ -30,7 +30,7 @@ Here is a look at everything that shipped in 2026.
 
 <p style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;">
   <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_01.png" alt="SmartRSS Feeds on iPhone with Liquid Glass" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_02.png" alt="SmartRSS Article List on iPhone" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_03.png" alt="SmartRSS Article Reading on iPhone with Liquid Glass" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
 </p>
 
 ### Smarter AI & Content Discovery
@@ -40,11 +40,6 @@ Here is a look at everything that shipped in 2026.
 * **AI Translation & Auto AI Actions**: Replaced legacy Google Translate with AI-powered translation (splitting title and body cleanly), added saved translations, and introduced per-feed Auto AI Actions.
 * **More AI Providers & Controls**: Added support for **OpenAI-compatible APIs**, **Mistral**, **Doubao**, **SiliconFlow**, and **OpenCode**, along with custom model selection, default prompts/actions, aggregation caching, configurable article limits, and mid-stream cancellation.
 * **Built-in RSS Directory**: Discover and preview curated feeds right inside the app before subscribing.
-
-<p style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_04.png" alt="SmartRSS AI Summary on iPhone" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_05.png" alt="SmartRSS Built-in RSS Directory" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-</p>
 
 <p style="text-align: center;">
   <img src="{{ site.github.url }}/assets/img/smartrss/2026/desktop_03.png" alt="SmartRSS Desktop AI Summary Split View" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
@@ -62,10 +57,6 @@ Here is a look at everything that shipped in 2026.
   <img src="{{ site.github.url }}/assets/img/smartrss/2026/ipad_01.png" alt="SmartRSS Split-Pane Reading on iPad" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
 </p>
 
-<p style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: center;">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_03.png" alt="SmartRSS Article Reading on iPhone" style="max-width: 240px; width: 46%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-</p>
-
 <p style="text-align: center;">
   <img src="{{ site.github.url }}/assets/img/smartrss/2026/mac_02.png" alt="SmartRSS Reading View on macOS" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
 </p>
@@ -81,14 +72,6 @@ Here is a look at everything that shipped in 2026.
 
 <p style="text-align: center;">
   <img src="{{ site.github.url }}/assets/img/smartrss/2026/duo_01_book_mode.png" alt="SmartRSS Foldable Book Mode" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-</p>
-
-<p style="text-align: center;">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/foldable_01_unfolded_1x1.png" alt="SmartRSS Unfolded Android Foldable Layout" style="max-width: 85%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-</p>
-
-<p style="text-align: center;">
-  <img src="{{ site.github.url }}/assets/img/smartrss/2026/iphone_06.png" alt="SmartRSS Cloud Sync Accounts" style="max-width: 240px; width: 60%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
 </p>
 
 ---

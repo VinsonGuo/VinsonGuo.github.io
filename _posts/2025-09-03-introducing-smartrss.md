@@ -34,7 +34,17 @@ image: assets/img/smartrss/smartrss-logo.PNG
 
 ## What makes SmartRSS special?
 
-SmartRSS is an RSS reader that works the same way everywhere. Open the same feeds from any device, **Android, iOS, macOS, or Windows**, in one interface.
+SmartRSS is an RSS reader that works the same way everywhere. Open the same feeds from any device, **Android, iOS, macOS, Windows, or Linux**, in one interface.
+
+<p style="text-align: center;">
+<img src="{{ site.github.url }}/assets/img/smartrss/2026/mac_02.png" alt="SmartRSS on macOS Desktop"
+style="max-width: 100%; height: auto; margin: 16px auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+</p>
+
+<p style="text-align: center;">
+<img src="{{ site.github.url }}/assets/img/smartrss/2026/ipad_01.png" alt="SmartRSS on iPad"
+style="max-width: 100%; height: auto; margin: 16px auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+</p>
 
 ### AI features that work for you
 
@@ -123,6 +133,11 @@ style="max-width: 200px; height: auto; margin: 20px; border-radius: 10px; box-sh
 - Smart content parsing: articles keep their images and multimedia formatting
 - Quick actions for sharing, bookmarking, and navigation
 - Responsive design for different screen sizes
+
+<p style="text-align: center;">
+<img src="{{ site.github.url }}/assets/img/smartrss/2026/duo_07_promo_all_postures.png" alt="SmartRSS on iPhone Duo and Foldables"
+style="max-width: 100%; height: auto; margin: 16px auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+</p>
 
 VoiceOver and TalkBack are fully supported, and Bionic Reading helps guide your eyes through text.
 
