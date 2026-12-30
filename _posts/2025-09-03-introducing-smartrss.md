@@ -8,28 +8,7 @@ image: assets/img/smartrss/smartrss-logo.PNG
 
 **SmartRSS** takes RSS reading beyond the ordinary. Bring all your favorite content into one place, from RSS feeds and blogs to podcasts, YouTube, Reddit, Substack, Mastodon, Bluesky, and more. Discover 80,000+ built-in sources and use AI to summarize, translate, and understand articles faster, while text-to-speech turns your reading list into high-quality audio. With powerful customization, offline reading, and seamless sync across popular RSS services, SmartRSS adapts to the way you read.
 
-<div class="app-download-section">
-  <h3>📱 Download SmartRSS Now</h3>
-  <p>Available on iOS, Android, and Desktop platforms</p>
-  <div class="download-buttons">
-    <a href="https://apps.apple.com/app/smartrss-ai-rss-reader/id6749771900" class="download-btn">
-      <span class="btn-icon">🍎</span>
-      Download for iOS/macOS
-    </a>
-    <a href="https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader" class="download-btn">
-      <span class="btn-icon">🤖</span>
-      Download for Android
-    </a>
-    <a href="https://apps.microsoft.com/detail/9n4b5dxrkrm7" class="download-btn">
-      <span class="btn-icon">💻</span>
-      Download for Windows
-    </a>
-    <a href="https://github.com/VinsonGuo/SmartRSS-Linux/releases" class="download-btn">
-      <span class="btn-icon">💻</span>
-      Download for Linux
-    </a>
-  </div>
-</div>
+{% include smartrss-download.html title="Download SmartRSS Now" %}
 
 ## What makes SmartRSS special?
 

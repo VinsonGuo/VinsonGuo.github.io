@@ -102,27 +102,6 @@ Here is a look at everything that shipped in 2026.
 
 ---
 
-<div class="app-download-section">
-  <h3>📱 Download SmartRSS</h3>
-  <p>Available on iOS, Android, macOS, Windows, and Linux</p>
-  <div class="download-buttons">
-    <a href="https://apps.apple.com/app/smartrss-ai-rss-reader/id6749771900" class="download-btn">
-      <span class="btn-icon">🍎</span>
-      Download for iOS/macOS
-    </a>
-    <a href="https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader" class="download-btn">
-      <span class="btn-icon">🤖</span>
-      Download for Android
-    </a>
-    <a href="https://apps.microsoft.com/detail/9n4b5dxrkrm7" class="download-btn">
-      <span class="btn-icon">💻</span>
-      Download for Windows
-    </a>
-    <a href="https://github.com/VinsonGuo/SmartRSS-Linux/releases" class="download-btn">
-      <span class="btn-icon">🐧</span>
-      Download for Linux
-    </a>
-  </div>
-</div>
+{% include smartrss-download.html %}
 
 Thank you to everyone who used SmartRSS, shared feedback, and reported bugs throughout 2026. Here's to an even better 2027!
