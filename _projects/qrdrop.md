@@ -12,16 +12,20 @@ accent: "#0071e3"
 platforms:
   - iOS
   - Android
+  - Windows
 downloads:
-  - label: App Store
-    note: iOS
+  - label: iOS
+    note: App Store
     url: https://apps.apple.com/app/id6794542714
-  - label: Google Play
-    note: Android
+  - label: Android
+    note: Google Play
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.qr_file_sender
+  - label: Windows
+    note: Microsoft Store
+    url: https://apps.microsoft.com/detail/9npjptck5n8v
 features_title: "File transfer, simplified"
 final_title: "Transfer files in seconds"
-final_text: "Free on iOS and Android."
+final_text: "Free on iOS, Android, and Windows."
 youtube_id: X-LFiUP487g
 video_title: "See QRDrop in action"
 showcase_screenshots:

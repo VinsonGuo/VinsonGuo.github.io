@@ -22,14 +22,14 @@ platforms:
   - Windows
   - Linux
 downloads:
-  - label: App Store
-    note: iOS & macOS
+  - label: iOS & macOS
+    note: App Store
     url: https://apps.apple.com/app/smartrss-ai-rss-reader/id6749771900
-  - label: Google Play
-    note: Android
+  - label: Android
+    note: Google Play
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader
-  - label: Microsoft Store
-    note: Windows
+  - label: Windows
+    note: Microsoft Store
     url: https://apps.microsoft.com/detail/9n4b5dxrkrm7
   - label: Linux
     note: GitHub Releases

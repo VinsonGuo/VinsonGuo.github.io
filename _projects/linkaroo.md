@@ -18,11 +18,11 @@ platforms:
   - Android
   - macOS
 downloads:
-  - label: App Store
-    note: iOS & macOS
+  - label: iOS & macOS
+    note: App Store
     url: https://apps.apple.com/app/id6816641683
-  - label: Google Play
-    note: Android
+  - label: Android
+    note: Google Play
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.smartlinks
 integrations:
   - wallabag.it

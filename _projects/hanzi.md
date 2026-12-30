@@ -15,11 +15,11 @@ platforms:
   - iOS
   - Android
 downloads:
-  - label: App Store
-    note: iOS
+  - label: iOS
+    note: App Store
     url: https://apps.apple.com/app/id6794589140
-  - label: Google Play
-    note: Android
+  - label: Android
+    note: Google Play
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.hanzi_learning.hsk
 features_title: "Hanzi learning, done right"
 final_title: "Start writing characters today"

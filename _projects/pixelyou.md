@@ -13,11 +13,11 @@ platforms:
   - iOS
   - Android
 downloads:
-  - label: App Store
-    note: iOS
+  - label: iOS
+    note: App Store
     url: https://apps.apple.com/app/id6823249651
-  - label: Google Play
-    note: Android
+  - label: Android
+    note: Google Play
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.pixelyou
 features_title: "Pixel art that's actually pixel art"
 final_title: "Turn photos into retro pixel art"
