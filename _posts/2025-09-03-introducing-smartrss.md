@@ -3,7 +3,6 @@ layout: post
 title: "Introducing SmartRSS: An AI-Powered, Cross-Platform RSS Reader"
 author: "Vinson Guo"
 categories: [apps, rss, mobile-development]
-sticky: true
 image: assets/img/smartrss/smartrss-logo.PNG
 ---
 
@@ -21,7 +20,7 @@ image: assets/img/smartrss/smartrss-logo.PNG
       <span class="btn-icon">🤖</span>
       Download for Android
     </a>
-    <a href="https://github.com/VinsonGuo/SmartRSS-Windows/releases" class="download-btn">
+    <a href="https://apps.microsoft.com/detail/9n4b5dxrkrm7" class="download-btn">
       <span class="btn-icon">💻</span>
       Download for Windows
     </a>

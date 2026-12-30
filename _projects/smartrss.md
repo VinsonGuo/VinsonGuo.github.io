@@ -28,9 +28,9 @@ downloads:
   - label: Google Play
     note: Android
     url: https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader
-  - label: Windows
-    note: GitHub Releases
-    url: https://github.com/VinsonGuo/SmartRSS-Windows/releases
+  - label: Microsoft Store
+    note: Windows
+    url: https://apps.microsoft.com/detail/9n4b5dxrkrm7
   - label: Linux
     note: GitHub Releases
     url: https://github.com/VinsonGuo/SmartRSS-Linux/releases

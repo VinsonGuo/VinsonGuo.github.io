@@ -622,7 +622,7 @@ Happy reading!
       <span class="btn-icon">🤖</span>
       Download for Android
     </a>
-    <a href="https://github.com/VinsonGuo/SmartRSS-Windows/releases" class="download-btn">
+    <a href="https://apps.microsoft.com/detail/9n4b5dxrkrm7" class="download-btn">
       <span class="btn-icon">💻</span>
       Download for Windows
     </a>
