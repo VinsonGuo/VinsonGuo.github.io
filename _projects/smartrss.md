@@ -32,8 +32,8 @@ downloads:
     note: Microsoft Store
     url: https://apps.microsoft.com/detail/9n4b5dxrkrm7
   - label: Linux
-    note: GitHub Releases
-    url: https://github.com/VinsonGuo/SmartRSS-Linux/releases
+    note: Flathub
+    url: https://flathub.org/en/apps/io.github.vinsonguo.SmartRSS
 integrations:
   - FreshRSS
   - Miniflux
